@@ -3,7 +3,9 @@
 <img src="https://img.shields.io/badge/dynamic/json?&label=Total%20Forks&color=bb2527&style=flat&style=for-the-badge&query=%24.forks&url=https://api.github-star-counter.workers.dev/user/sc7nthe" alt="Profile Forks"></a>
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)](https://www.rust-lang.org/)
+
 ```asm
 section .data
     msg db 'SC7NTHE', 0
@@ -25,6 +27,6 @@ _start:
 
 ```lua
        OS  :  Windows, Debian
-Languages  :  Python, Javascript
+Languages  :  Python, Typescript, Rust
    Editor  :  Visual Studio Code
 ```
